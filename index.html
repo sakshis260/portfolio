@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakshi Shirdhonkar | B.Tech Electronics & Telecommunication | Portfolio</title>
+  <meta name="description" content="Official personal portfolio of Sakshi Shirdhonkar - B.Tech in Electronics and Telecommunication Engineering, IoT developer, and software enthusiast.">
+  <meta name="keywords" content="Sakshi Shirdhonkar, iPortfolio, Portfolio, Electronics and Telecommunication, ENTC, IoT, Embedded Systems, Web Developer, Engineering">
+  <meta name="author" content="Sakshi Shirdhonkar">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sakshi Shirdhonkar | Portfolio">
+  <meta property="og:description" content="Pursuing B.Tech in Electronics & Telecommunication Engineering. Explore my projects, skills, and resume.">
+  <meta property="og:image" content="assets/img/profile.png">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Outfit, Poppins, Inter & Raleway -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Mobile Header Bar -->
+  <header class="mobile-header" id="mobile-header">
+    <div class="mobile-brand">
+      <img src="assets/img/profile.png" alt="Sakshi Shirdhonkar" class="mobile-avatar">
+      <span class="mobile-name">Sakshi Shirdhonkar</span>
+    </div>
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+      <i class="bi bi-list"></i>
+    </button>
+  </header>
+
+  <!-- Offcanvas Mobile Backdrop -->
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <!-- Main Application Layout -->
+  <div class="app-container">
+
+    <!-- ====================================================================
+         Sidebar Navigation (iPortfolio Style with Modern Polish)
+         ==================================================================== -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-inner">
+        
+        <!-- Profile Header -->
+        <div class="profile-card">
+          <div class="profile-avatar-wrapper">
+            <img src="assets/img/profile.png" alt="Sakshi Shirdhonkar" class="profile-avatar">
+            <span class="profile-status" title="Available for opportunities"></span>
+          </div>
+          <h1 class="profile-name">Sakshi Shirdhonkar</h1>
+          <p class="profile-tag">B.Tech ENTC Student</p>
+          
+          <!-- Social Icons -->
+          <div class="social-links">
+            <a href="mailto:sakshishirdhonkar@gmail.com" class="social-link" title="Send Email" aria-label="Email">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+            <a href="tel:9764643488" class="social-link" title="Call Me" aria-label="Phone">
+              <i class="bi bi-telephone-fill"></i>
+            </a>
+            <a href="https://wa.me/919764643488?text=Hi%20Sakshi,%20I%20saw%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="social-link whatsapp-icon" title="WhatsApp" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn Profile" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub Profile" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Navigation Menu with Scrollspy -->
+        <nav class="nav-menu" aria-label="Main Navigation">
+          <ul>
+            <li class="nav-item">
+              <a href="#hero" class="nav-link active">
+                <i class="bi bi-house-door navicon"></i>
+                <span>Home</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">
+                <i class="bi bi-person navicon"></i>
+                <span>About</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#facts" class="nav-link">
+                <i class="bi bi-bar-chart navicon"></i>
+                <span>Facts</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#skills" class="nav-link">
+                <i class="bi bi-lightning-charge navicon"></i>
+                <span>Skills</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#resume" class="nav-link">
+                <i class="bi bi-file-earmark-text navicon"></i>
+                <span>Resume</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#portfolio" class="nav-link">
+                <i class="bi bi-grid navicon"></i>
+                <span>Portfolio</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#services" class="nav-link">
+                <i class="bi bi-hdd-stack navicon"></i>
+                <span>Services</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#certifications" class="nav-link">
+                <i class="bi bi-patch-check navicon"></i>
+                <span>Certifications</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">
+                <i class="bi bi-envelope navicon"></i>
+                <span>Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Sidebar Footer -->
+        <div class="sidebar-footer">
+          <p>&copy; 2026 <strong>Sakshi Shirdhonkar</strong><br>All rights reserved.</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Main Content Wrapper
+         ==================================================================== -->
+    <main class="main-content">
+
+      <!-- 1. Hero Section -->
+      <section class="hero-section" id="hero">
+        <canvas class="hero-canvas" id="hero-canvas"></canvas>
+        <div class="hero-content">
+          <div class="hero-greeting">
+            <i class="bi bi-sparkles"></i> Welcome to my official portfolio
+          </div>
+          <h1 class="hero-name">Sakshi Shirdhonkar</h1>
+          <div class="hero-typed-wrapper">
+            <span class="typed-prefix">I am a</span>
+            <span class="typed-text" id="typed-text"></span>
+            <span class="typed-cursor"></span>
+          </div>
+          <p class="hero-bio">
+            Pursuing B.Tech in Electronics & Telecommunication Engineering with a passion for designing intelligent IoT systems, microcontroller architectures, modern web interfaces, and wireless signal applications.
+          </p>
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">
+              <i class="bi bi-grid-fill"></i> View My Work
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="bi bi-envelope-fill"></i> Contact Me
+            </a>
+            <a href="tel:9764643488" class="btn btn-outline">
+              <i class="bi bi-telephone-fill"></i> +91 9764643488
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Section -->
+      <section class="section" id="about">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-person-heart"></i> Get To Know Me
+            </div>
+            <h2 class="section-title">About <span>Me</span></h2>
+            <p class="section-subtitle">
+              Passionate engineering student combining hardware innovation, embedded firmware, and modern web software to build practical real-world solutions.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <!-- Left: Profile Image Card -->
+            <div class="about-image-card">
+              <img src="assets/img/profile.png" alt="Sakshi Shirdhonkar" class="about-image">
+              <div class="about-image-overlay">
+                <div class="about-badge-icon">
+                  <i class="bi bi-cpu-fill"></i>
+                </div>
+                <div class="about-overlay-text">
+                  <h4>Sakshi Shirdhonkar</h4>
+                  <p>B.Tech ENTC Engineer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Bio Details -->
+            <div class="about-details">
+              <h3 class="about-intro-title">
+                B.Tech in <span>Electronics & Telecommunication</span> Engineering
+              </h3>
+              <p class="about-description">
+                I am an enthusiastic engineering student dedicated to mastering the convergence of physical electronics and intelligent digital software. My academic foundation covers microcontroller architectures (ESP32, Arduino), sensor telemetry, RF communication, circuit simulation, and responsive web technologies.
+              </p>
+              <p class="about-description">
+                I enjoy transforming theoretical engineering concepts into working hardware prototypes and intuitive web applications that make a tangible impact.
+              </p>
+
+              <!-- Personal Information Grid -->
+              <div class="about-info-grid">
+                <div class="info-item">
+                  <div class="info-icon">
+                    <i class="bi bi-mortarboard-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <span class="info-label">Degree</span>
+                    <span class="info-value">B.Tech ENTC (Pursuing)</span>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <i class="bi bi-telephone-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <span class="info-label">Phone</span>
+                    <span class="info-value"><a href="tel:9764643488">+91 9764643488</a></span>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <i class="bi bi-envelope-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <span class="info-label">Email</span>
+                    <span class="info-value"><a href="mailto:sakshishirdhonkar@gmail.com">sakshishirdhonkar@gmail.com</a></span>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <i class="bi bi-geo-alt-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <span class="info-label">City / State</span>
+                    <span class="info-value">Maharashtra, India</span>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <i class="bi bi-check-circle-fill"></i>
+                  </div>
+                  <div class="info-content">
+                    <span class="info-label">Availability</span>
+                    <span class="info-value">Open for Internships</span>
+                  </div>
+                </div>
+
+                <div class="info-item">
+                  <div class="info-icon">
+                    <i class="bi bi-translate"></i>
+                  </div>
+                  <div class="info-content">
+                    <span class="info-label">Languages</span>
+                    <span class="info-value">English, Hindi, Marathi</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Facts / Stats Section -->
+      <section class="section" id="facts">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-speedometer2"></i> Key Metrics
+            </div>
+            <h2 class="section-title">Academic & Project <span>Facts</span></h2>
+            <p class="section-subtitle">
+              A quick snapshot of my academic accomplishments, hands-on project portfolio, and technical skill breadth.
+            </p>
+          </div>
+
+          <div class="facts-grid">
+            <div class="fact-card">
+              <div class="fact-icon">
+                <i class="bi bi-folder-check"></i>
+              </div>
+              <div class="fact-number" data-count="10" data-suffix="+">0</div>
+              <div class="fact-title">Projects Built</div>
+              <p class="fact-desc">Hardware prototypes, IoT systems & web applications.</p>
+            </div>
+
+            <div class="fact-card">
+              <div class="fact-icon">
+                <i class="bi bi-mortarboard"></i>
+              </div>
+              <div class="fact-number" data-count="8" data-suffix=".8+">0</div>
+              <div class="fact-title">Academic CGPA</div>
+              <p class="fact-desc">Consistent high performance in engineering coursework.</p>
+            </div>
+
+            <div class="fact-card">
+              <div class="fact-icon">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <div class="fact-number" data-count="15" data-suffix="+">0</div>
+              <div class="fact-title">Technical Skills</div>
+              <p class="fact-desc">Languages, embedded tools, simulation suites & frameworks.</p>
+            </div>
+
+            <div class="fact-card">
+              <div class="fact-icon">
+                <i class="bi bi-award"></i>
+              </div>
+              <div class="fact-number" data-count="5" data-suffix="+">0</div>
+              <div class="fact-title">Certifications</div>
+              <p class="fact-desc">Professional credentials from NPTEL, Coursera & fests.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Skills Section -->
+      <section class="section" id="skills">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-tools"></i> Core Capabilities
+            </div>
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <p class="section-subtitle">
+              Proficiency across programming languages, embedded hardware architectures, telecommunication, and web tools.
+            </p>
+          </div>
+
+          <div class="skills-container">
+            <!-- Hardware & Embedded Systems -->
+            <div class="skills-category">
+              <div class="category-header">
+                <div class="category-icon">
+                  <i class="bi bi-motherboard-fill"></i>
+                </div>
+                <h3 class="category-title">Hardware & Embedded Systems</h3>
+              </div>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Arduino & ESP32 / ESP8266 Microcontrollers</span>
+                    <span>88%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="88%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Sensor Interfacing (Biometric, Temp, Ultrasonic, Gas)</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="85%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Circuit Simulation (Proteus, Multisim, Tinkercad)</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="80%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>IoT Protocols (MQTT, HTTP, LoRa, Bluetooth HC-05)</span>
+                    <span>82%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="82%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tech Badges -->
+              <div class="tech-pills">
+                <span class="tech-pill"><i class="bi bi-check2"></i> PCB Prototyping</span>
+                <span class="tech-pill"><i class="bi bi-check2"></i> I2C & SPI Protocol</span>
+                <span class="tech-pill"><i class="bi bi-check2"></i> Relay Modules</span>
+                <span class="tech-pill"><i class="bi bi-check2"></i> Power Supplies</span>
+              </div>
+            </div>
+
+            <!-- Programming & Web Software -->
+            <div class="skills-category">
+              <div class="category-header">
+                <div class="category-icon">
+                  <i class="bi bi-code-square"></i>
+                </div>
+                <h3 class="category-title">Programming & Software</h3>
+              </div>
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>C & C++ (Embedded & Algorithms)</span>
+                    <span>85%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="85%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>Python (Automation & Data Processing)</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="80%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>HTML5, Modern CSS3 & Responsive UI</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="90%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-info">
+                    <span>JavaScript (ES6+) & DOM Manipulation</span>
+                    <span>78%</span>
+                  </div>
+                  <div class="skill-progress-bar">
+                    <div class="skill-fill" data-progress="78%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tech Badges -->
+              <div class="tech-pills">
+                <span class="tech-pill"><i class="bi bi-check2"></i> MATLAB / Simulink</span>
+                <span class="tech-pill"><i class="bi bi-check2"></i> Git & GitHub</span>
+                <span class="tech-pill"><i class="bi bi-check2"></i> VS Code</span>
+                <span class="tech-pill"><i class="bi bi-check2"></i> JSON & REST APIs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Resume Section -->
+      <section class="section" id="resume">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-file-earmark-person"></i> Academic Roadmap
+            </div>
+            <h2 class="section-title">My <span>Resume</span></h2>
+            <p class="section-subtitle">
+              Detailed chronology of my academic education, leadership experiences, and practical engineering projects.
+            </p>
+          </div>
+
+          <div class="resume-grid">
+            <!-- Left Column: Education & Summary -->
+            <div class="resume-column">
+              <h3 class="resume-column-title">
+                <i class="bi bi-book-half"></i> Education Timeline
+              </h3>
+              <div class="timeline">
+                <!-- Education Item 1 -->
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Bachelor of Technology (B.Tech)</h4>
+                      <span class="timeline-badge">2022 - Present (Pursuing)</span>
+                    </div>
+                    <div class="timeline-subtitle">Electronics and Telecommunication Engineering (ENTC)</div>
+                    <p class="timeline-desc">
+                      Pursuing undergraduate degree with rigorous coursework in microprocessors, digital signal processing, communication systems, and electronic circuit design.
+                    </p>
+                    <ul class="timeline-points">
+                      <li>Consistently high academic standing with CGPA of 8.8+.</li>
+                      <li>Hands-on laboratory experience with digital storage oscilloscopes, function generators, and microcontroller programmers.</li>
+                      <li>Active participant in inter-college technical design exhibitions and hackathons.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Education Item 2 -->
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Higher Secondary Certificate (HSC - 12th)</h4>
+                      <span class="timeline-badge">Completed</span>
+                    </div>
+                    <div class="timeline-subtitle">Science Stream (Physics, Chemistry, Math, Electronics)</div>
+                    <p class="timeline-desc">
+                      Developed strong analytical foundations in calculus, basic semiconductors, and electrical circuitry.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Education Item 3 -->
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Secondary School Certificate (SSC - 10th)</h4>
+                      <span class="timeline-badge">Completed with Distinction</span>
+                    </div>
+                    <div class="timeline-subtitle">State Board of Maharashtra</div>
+                    <p class="timeline-desc">
+                      Graduated with high honors, actively participating in mathematics and science Olympiads.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Projects & Leadership -->
+            <div class="resume-column">
+              <h3 class="resume-column-title">
+                <i class="bi bi-briefcase-fill"></i> Project Experience & Activities
+              </h3>
+              <div class="timeline">
+                <!-- Activity Item 1 -->
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">IoT & Embedded Systems Project Lead</h4>
+                      <span class="timeline-badge">Engineering Projects</span>
+                    </div>
+                    <div class="timeline-subtitle">Departmental Innovation Lab</div>
+                    <p class="timeline-desc">
+                      Led development of sensor-driven IoT prototypes integrating ESP32, OLED displays, and real-time cloud data dashboards.
+                    </p>
+                    <ul class="timeline-points">
+                      <li>Engineered pulse oximeter & temperature telemetry devices for remote patient monitoring.</li>
+                      <li>Programmed firmware in C++ and optimized battery power consumption by 40%.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Activity Item 2 -->
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Technical Committee & Club Member</h4>
+                      <span class="timeline-badge">Active Role</span>
+                    </div>
+                    <div class="timeline-subtitle">Student Engineering Association</div>
+                    <p class="timeline-desc">
+                      Coordinated technical workshops, robotics building competitions, and peer coding events.
+                    </p>
+                    <ul class="timeline-points">
+                      <li>Conducted hands-on training sessions on Arduino microcontrollers for junior students.</li>
+                      <li>Authored step-by-step circuit assembly guides and technical documentation.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Activity Item 3 -->
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-card">
+                    <div class="timeline-header">
+                      <h4 class="timeline-title">Frontend Web & Digital Projects</h4>
+                      <span class="timeline-badge">Self-Directed</span>
+                    </div>
+                    <div class="timeline-subtitle">Web Engineering</div>
+                    <p class="timeline-desc">
+                      Designed and deployed responsive web interfaces with semantic HTML5, modern CSS3 layouts, and vanilla JavaScript.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Portfolio / Projects Section -->
+      <section class="section" id="portfolio">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-grid-1x2-fill"></i> Showcase
+            </div>
+            <h2 class="section-title">Featured <span>Portfolio</span></h2>
+            <p class="section-subtitle">
+              A curated selection of my practical engineering projects spanning IoT, telecommunication, and web development.
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="iot">IoT & Hardware</button>
+            <button class="filter-btn" data-filter="telecom">Telecom & Signals</button>
+            <button class="filter-btn" data-filter="web">Web & Software</button>
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="projects-grid">
+            <!-- Project 1: IoT Health -->
+            <div class="project-card" data-category="iot">
+              <div class="project-thumb-wrapper">
+                <img src="assets/img/project-health.jpg" alt="Smart IoT Healthcare Monitor" class="project-thumb">
+                <div class="project-overlay">
+                  <button class="overlay-btn open-modal-btn" data-project="iot-health" title="View Details" aria-label="View IoT Health details">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="View Source Code" aria-label="GitHub Source">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">IoT & Embedded Systems</span>
+                <h4 class="project-title">Smart IoT Healthcare Monitor</h4>
+                <p class="project-desc">
+                  Wearable health telemetry device with ESP32, pulse oximeter, and digital temperature sensors streaming real-time vitals to a cloud dashboard.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">ESP32</span>
+                  <span class="project-tag">MAX30102</span>
+                  <span class="project-tag">MQTT</span>
+                  <span class="project-tag">C++</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2: Home Automation -->
+            <div class="project-card" data-category="iot">
+              <div class="project-thumb-wrapper">
+                <img src="assets/img/project-home.jpg" alt="Smart Home Automation" class="project-thumb">
+                <div class="project-overlay">
+                  <button class="overlay-btn open-modal-btn" data-project="home-auto" title="View Details" aria-label="View Home Automation details">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="View Source Code" aria-label="GitHub Source">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">IoT & Hardware</span>
+                <h4 class="project-title">Smart Home & Energy Controller</h4>
+                <p class="project-desc">
+                  Dual Bluetooth and Wi-Fi home automation hub with 4-channel isolated relays and smartphone app controls for lighting and climate.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Arduino</span>
+                  <span class="project-tag">Bluetooth</span>
+                  <span class="project-tag">Relays</span>
+                  <span class="project-tag">C++</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3: Telecom & RF -->
+            <div class="project-card" data-category="telecom">
+              <div class="project-thumb-wrapper">
+                <img src="assets/img/project-telecom.jpg" alt="Wireless RF Telemetry" class="project-thumb">
+                <div class="project-overlay">
+                  <button class="overlay-btn open-modal-btn" data-project="telecom-rf" title="View Details" aria-label="View Telecom details">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="View Source Code" aria-label="GitHub Source">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">Telecom & Signal Processing</span>
+                <h4 class="project-title">Wireless RF Telemetry Station</h4>
+                <p class="project-desc">
+                  High-frequency RF transceiver communication system with DSP digital filtering, Manchester encoding, and MATLAB modulation analysis.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">RF 433MHz</span>
+                  <span class="project-tag">MATLAB</span>
+                  <span class="project-tag">DSP</span>
+                  <span class="project-tag">Antenna</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4: Web Portfolio -->
+            <div class="project-card" data-category="web">
+              <div class="project-thumb-wrapper">
+                <img src="assets/img/project-web.jpg" alt="Personal Portfolio Web App" class="project-thumb">
+                <div class="project-overlay">
+                  <button class="overlay-btn open-modal-btn" data-project="web-portfolio" title="View Details" aria-label="View Portfolio details">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="View Source Code" aria-label="GitHub Source">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">Web & Software</span>
+                <h4 class="project-title">Responsive Personal Portfolio</h4>
+                <p class="project-desc">
+                  Modern, high-performance web app with dark/light themes, dynamic particle canvas, typing effects, and smooth offcanvas mobile navigation.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">HTML5</span>
+                  <span class="project-tag">CSS3</span>
+                  <span class="project-tag">JavaScript</span>
+                  <span class="project-tag">Responsive</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 5: Agro-Tech IoT -->
+            <div class="project-card" data-category="iot">
+              <div class="project-thumb-wrapper">
+                <img src="assets/img/project-agri.jpg" alt="Automated Agro-Tech Station" class="project-thumb">
+                <div class="project-overlay">
+                  <button class="overlay-btn open-modal-btn" data-project="agri-iot" title="View Details" aria-label="View Agri-Tech details">
+                    <i class="bi bi-eye-fill"></i>
+                  </button>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="overlay-btn" title="View Source Code" aria-label="GitHub Source">
+                    <i class="bi bi-github"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-category">IoT & Embedded Systems</span>
+                <h4 class="project-title">Automated Agro-Tech Station</h4>
+                <p class="project-desc">
+                  Autonomous solar-powered farm monitoring unit with soil pH/moisture sensors, LoRa wireless telemetry, and automated solenoid irrigation.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">LoRa</span>
+                  <span class="project-tag">Solar IoT</span>
+                  <span class="project-tag">Soil Sensors</span>
+                  <span class="project-tag">C++</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Services & Strengths Section -->
+      <section class="section" id="services">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-briefcase"></i> What I Offer
+            </div>
+            <h2 class="section-title">Areas of <span>Expertise</span></h2>
+            <p class="section-subtitle">
+              Specialized services and domain knowledge I bring to engineering projects and team collaborations.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-cpu"></i>
+              </div>
+              <h4 class="service-title">IoT Systems Architecture</h4>
+              <p class="service-desc">
+                Architecting end-to-end IoT solutions with sensor nodes, telemetry protocols (MQTT/HTTP), cloud brokers, and web dashboards.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-motherboard"></i>
+              </div>
+              <h4 class="service-title">Embedded Firmware Coding</h4>
+              <p class="service-desc">
+                Writing robust, efficient C/C++ firmware for ESP32, ESP8266, and Arduino microcontrollers with optimized sleep modes.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-laptop"></i>
+              </div>
+              <h4 class="service-title">Modern Web Development</h4>
+              <p class="service-desc">
+                Building fully responsive, fast-loading, mobile-friendly websites and interactive dashboards with HTML5, CSS3, and JavaScript.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-broadcast-pin"></i>
+              </div>
+              <h4 class="service-title">Wireless & RF Telemetry</h4>
+              <p class="service-desc">
+                Configuring point-to-point RF transceivers, Bluetooth HC-05 modules, and LoRa long-range wireless communication links.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-diagram-3"></i>
+              </div>
+              <h4 class="service-title">Circuit & PCB Prototyping</h4>
+              <p class="service-desc">
+                Simulating analog/digital circuits in Proteus and Multisim, breadboard prototyping, and component selection.
+              </p>
+            </div>
+
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="bi bi-bar-chart-line"></i>
+              </div>
+              <h4 class="service-title">Signal & Data Analysis</h4>
+              <p class="service-desc">
+                Analyzing signals and waveforms in MATLAB & Python, implementing basic digital filtering, FFT, and data visualization.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Certifications & Achievements Section -->
+      <section class="section" id="certifications">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-award-fill"></i> Honors & Credentials
+            </div>
+            <h2 class="section-title">Certifications & <span>Badges</span></h2>
+            <p class="section-subtitle">
+              Professional training courses, technical certifications, and honors earned during my engineering journey.
+            </p>
+          </div>
+
+          <div class="certs-grid">
+            <div class="cert-card">
+              <div class="cert-icon">
+                <i class="bi bi-cpu-fill"></i>
+              </div>
+              <div class="cert-info">
+                <h4>Internet of Things & Embedded Firmware</h4>
+                <div class="cert-issuer">NPTEL / Coursera Certification</div>
+                <p class="cert-desc">Comprehensive study of microcontroller architectures, sensor interfacing protocols, and cloud IoT platforms.</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon">
+                <i class="bi bi-filetype-py"></i>
+              </div>
+              <div class="cert-info">
+                <h4>Python for Engineering & Data Analysis</h4>
+                <div class="cert-issuer">Online Professional Course</div>
+                <p class="cert-desc">Mastered data manipulation, mathematical computing with NumPy, and automating test scripts in Python.</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <div class="cert-info">
+                <h4>Web Development & Responsive UI Design</h4>
+                <div class="cert-issuer">Frontend Certification</div>
+                <p class="cert-desc">Hands-on training in semantic HTML5, modern CSS3 layout systems, responsive design, and JavaScript DOM manipulation.</p>
+              </div>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon">
+                <i class="bi bi-trophy-fill"></i>
+              </div>
+              <div class="cert-info">
+                <h4>Technical Symposium Project Finalist</h4>
+                <div class="cert-issuer">Inter-College Engineering Fest</div>
+                <p class="cert-desc">Recognized for innovative IoT smart health monitoring hardware demonstration and live project pitch.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Contact Section -->
+      <section class="section" id="contact">
+        <div class="section-container">
+          <div class="section-header">
+            <div class="section-badge">
+              <i class="bi bi-envelope-paper-fill"></i> Direct Communication
+            </div>
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <p class="section-subtitle">
+              Feel free to reach out for internship opportunities, project collaborations, or technical inquiries!
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <!-- Contact Cards -->
+            <div class="contact-info-cards">
+              <!-- Phone Card -->
+              <a href="tel:9764643488" class="contact-card" title="Click to Call">
+                <div class="contact-card-icon">
+                  <i class="bi bi-telephone-outbound-fill"></i>
+                </div>
+                <div class="contact-card-details">
+                  <h5>Call Me</h5>
+                  <p>+91 9764643488</p>
+                </div>
+              </a>
+
+              <!-- WhatsApp Card -->
+              <a href="https://wa.me/919764643488?text=Hi%20Sakshi,%20I%20visited%20your%20portfolio!" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp" title="Chat on WhatsApp">
+                <div class="contact-card-icon">
+                  <i class="bi bi-whatsapp"></i>
+                </div>
+                <div class="contact-card-details">
+                  <h5>WhatsApp Chat</h5>
+                  <p>+91 9764643488</p>
+                </div>
+              </a>
+
+              <!-- Email Card -->
+              <a href="mailto:sakshishirdhonkar@gmail.com" class="contact-card" title="Send Email">
+                <div class="contact-card-icon">
+                  <i class="bi bi-envelope-at-fill"></i>
+                </div>
+                <div class="contact-card-details">
+                  <h5>Email Address</h5>
+                  <p>sakshishirdhonkar@gmail.com</p>
+                </div>
+              </a>
+
+              <!-- Location Card -->
+              <div class="contact-card">
+                <div class="contact-card-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div class="contact-card-details">
+                  <h5>Location</h5>
+                  <p>Maharashtra, India</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-card">
+              <h3 class="form-title">Send Me a Message</h3>
+              <form id="contact-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="form-name" class="form-label">Your Name</label>
+                    <input type="text" id="form-name" class="form-control" placeholder="e.g. John Doe" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="form-email" class="form-label">Your Email</label>
+                    <input type="email" id="form-email" class="form-control" placeholder="e.g. john@example.com" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-subject" class="form-label">Subject</label>
+                  <input type="text" id="form-subject" class="form-control" placeholder="e.g. Internship Opportunity / Project Collaboration" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-message" class="form-label">Message</label>
+                  <textarea id="form-message" class="form-control" placeholder="Hi Sakshi, I would like to discuss..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <i class="bi bi-send-fill"></i> Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Floating Controls (Theme Switcher & Back-To-Top) -->
+  <div class="floating-controls">
+    <button class="floating-btn" id="theme-toggle" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+      <i class="bi bi-sun-fill"></i>
+    </button>
+    <button class="floating-btn back-to-top" id="back-to-top" title="Back to top" aria-label="Scroll to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- Project Details Modal Dialog -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close dialog">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <img src="" alt="Project Preview" class="modal-image" id="modal-img">
+      <div class="modal-body">
+        <div class="modal-category" id="modal-category">Category</div>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="modal-description" id="modal-desc">Detailed project description will be placed here.</p>
+        
+        <h4 class="modal-highlights-title">Key Highlights & Architecture</h4>
+        <ul class="modal-highlights" id="modal-highlights">
+          <!-- Populated by JS -->
+        </ul>
+
+        <div class="modal-tags" id="modal-tags">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modal-source">
+            <i class="bi bi-github"></i> View GitHub Repository
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
